@@ -7,6 +7,9 @@
   --destaque-inverso
   --fundo-card
 */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Fira+Code:wght@300..700&display=swap');
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -22,21 +25,41 @@
     --fundo-card: #fff;
 }
 
-body {
+html { scroll-behavior: smooth; }
+
+/* Prevent header overlap when scrolling to anchors (adjust to header height) */
+section, article, main { scroll-margin-top: 90px; }
+
+body.dark-mode {
+    --fundo-principal: #121212;
+    --texto: #e0e0e0;
+    --texto-inverso: #121212;
+    --destaque: #863df6;
+    --destaque-inverso: #0077ff;
+    --fundo-card: #1e1e1e;
+}
+
+body {  
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     line-height: 1.5em;
     background-color: var(--fundo-principal);
     color: var(--texto);
-} 
+    transition: background-color 0.3s, color 0.3s;
+}
 
 header {
     background-color: var(--destaque);
     color: var(--texto-inverso);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     padding: 1em 0;
     text-align: center;
     justify-content: flex-end;
     align-content: center;
     display: flex;
+    align-content: center;
+    transition: background-color 0.3s; /* Transição suave */
 }
 
 nav#menu ul {
@@ -62,11 +85,14 @@ nav#menu a:hover {
 
 main {
     display: grid;
-    grid-template-columns: 1fr; /* Layout de coluna única por padrão (mobile) */
+    grid-template-columns: 1fr;
+    /* Layout de coluna única por padrão (mobile) */
     gap: 20px;
     padding: 20px;
-    max-width: 1200px; /* Largura máxima para o conteúdo */
-    margin: 20px auto 0 auto; /* Centraliza o 'main' e adiciona margem no topo */
+    max-width: 1200px;
+    /* Largura máxima para o conteúdo */
+    margin: 20px auto 0 auto;
+    /* Centraliza o 'main' e adiciona margem no topo */
 }
 
 section#ficha {
@@ -74,6 +100,7 @@ section#ficha {
     padding: 1.4em;
     border-radius: 8px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
 }
 
 section#ficha img {
@@ -86,6 +113,21 @@ section#ficha img {
     display: block;
     margin: auto;
     margin-bottom: 15px;
+}
+
+section#ficha > p {
+    font-family: 'Inter', sans-serif;
+    font-weight: lighter;
+    letter-spacing: 0.1em;
+    line-height: 1.4em;
+    word-spacing: 0px;
+}
+
+section#ficha h2 {
+    font-family: Archivo, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: 1.4em;
+    margin: 1em 0 1em 0;
 }
 
 div#social {
@@ -111,6 +153,7 @@ section#ficha h1 {
     text-align: center;
     margin-bottom: 10px;
 }
+
 section#ficha h2 {
     text-align: center;
     margin-bottom: 20px;
@@ -124,13 +167,13 @@ section#ficha p {
 }
 
 section#detalhes {
-    display: grid;  
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 3fr));
     gap: 20px;
 }
 
 article h2 {
-    margin-bottom: 20px;
+    margin-bottom: 30px;
 }
 
 article {
@@ -138,16 +181,17 @@ article {
     padding: 1.4em;
     border-radius: 8px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-}
+    transition: background-color 0.3s;
+}    
 
 /* Estilo para os subtítulos de skills (Técnico, Soft Skills) */
 article .tipo-skill {
-    margin-top: 20px; 
-    margin-bottom: 10px; 
-    padding-bottom: 5px; 
-    border-bottom: 2px solid var(--destaque-inverso); 
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--destaque-inverso);
     color: var(--destaque);
-    font-size: 1.2em; 
+    font-size: 1.2em;
 }
 
 /* Garante que o primeiro subtítulo não tenha margem extra no topo */
@@ -163,9 +207,9 @@ article .tipo-skill:first-of-type {
 }
 
 #skill-container .info {
-   display: grid;
-   grid-template-columns: 1fr ;
-   gap: 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
 }
 
 #skill-container .nome {
@@ -189,14 +233,13 @@ article .tipo-skill:first-of-type {
 #skill-container .progresso {
     height: 100%;
     border-radius: 4px;
-    position: relative; /* ESSENCIAL: para conter o brilho */
+    position: relative;
+    /* ESSENCIAL: para conter o brilho */
     /* Adicionamos o gradiente animado diretamente aqui */
-    background: linear-gradient(
-        90deg, 
-        #ff0000, #ff7300, #fffb00, #48ff00, 
-        #00ffd5, #002bff, #7a00ff, #ff00c8, 
-        #ff0000
-    );
+    background: linear-gradient(90deg,
+            #ff0000, #ff7300, #fffb00, #48ff00,
+            #00ffd5, #002bff, #7a00ff, #ff00c8,
+            #ff0000);
     background-size: 500%;
     animation: brilho-animado 4s linear infinite;
 }
@@ -209,11 +252,14 @@ article .tipo-skill:first-of-type {
     left: 0;
     width: 100%;
     height: 100%;
-    background: inherit; /* Herda o mesmo gradiente do .progresso */
+    background: inherit;
+    /* Herda o mesmo gradiente do .progresso */
     background-size: 500%;
     border-radius: 4px;
-    filter: blur(5px);   /* O efeito de brilho */
-    z-index: -1;         /* Joga o brilho para trás da barra principal */
+    filter: blur(5px);
+    /* O efeito de brilho */
+    z-index: -1;
+    /* Joga o brilho para trás da barra principal */
     animation: brilho-animado 4s linear infinite;
 }
 
@@ -223,6 +269,14 @@ article .tipo-skill:first-of-type {
     max-width: 800px;
     margin: 20px auto;
     padding-left: 20px;
+}
+
+.timeline p {
+    font-size: 1.2em;
+    font-weight: 300;
+    color: var(--destaque);
+    margin-bottom: 20px;
+    font-family: Archivo, Arial;
 }
 
 /* A linha vertical da timeline */
@@ -239,9 +293,9 @@ article .tipo-skill:first-of-type {
 .timeline-item {
     margin-bottom: 30px;
     position: relative;
-    padding-left: 40px; /* Espaço para a linha e o ponto */
+    padding-left: 40px;
+    /* Espaço para a linha e o ponto */
 }
-
 /* O ponto na linha do tempo */
 .timeline-dot {
     position: absolute;
@@ -258,7 +312,9 @@ article .tipo-skill:first-of-type {
     background-color: var(--fundo-principal); /* Um fundo sutil para destacar */
     padding: 15px;
     border-radius: 6px;
+    transition: background-color 0.3s;
 }
+
 
 .timeline-content h3 {
     font-size: 1.2em;
@@ -272,6 +328,11 @@ article .tipo-skill:first-of-type {
     margin-bottom: 5px;
 }
 
+.timeline-content:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s;
+}
+
 .timeline-date {
     display: block;
     font-size: 0.9em;
@@ -279,11 +340,77 @@ article .tipo-skill:first-of-type {
     margin-bottom: 10px;
 }
 
+/* --- ESTILO DA SEÇÃO DE PROJETOS --- */
+
+/* Remove a regra de grid do article, já que vamos controlar os cards individualmente */
+article#projetos {
+    display: block; /* Garante que ele se comporte como um bloco normal */
+}
+
+/* O contêiner de cada projeto individual */
+.projeto-card {
+    display: flex;         /* ATIVA O FLEXBOX! Isso coloca os filhos (imagem e info) lado a lado */
+    align-items: center;   /* Alinha a imagem e o texto verticalmente ao centro */
+    gap: 30px;             /* Cria um espaço de 30px entre a imagem e o texto */
+    margin-bottom: 40px;   /* Adiciona um espaço abaixo de cada card de projeto */
+}
+
+/* O contêiner da imagem (lado esquerdo) */
+.projeto-imagem {
+    flex-basis: 40%; /* Define que a imagem deve tentar ocupar 40% da largura */
+    flex-shrink: 0;  /* Impede que a imagem encolha em telas menores */
+}
+
+.projeto-imagem img {
+    width: 100%;       /* Faz a imagem preencher todo o seu contêiner */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.projeto-imagem img:hover {
+    transform: scale(1.03); /* Leve efeito de zoom ao passar o mouse */
+}
+
+/* O contêiner das informações (lado direito) */
+.projeto-info {
+    flex-basis: 60%; /* Define que o texto deve tentar ocupar os 60% restantes */
+}
+
+.projeto-info h3 {
+    color: var(--destaque);
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.projeto-info p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Estilo para o botão "Ver Projeto" */
+.btn-projeto {
+    display: inline-block;
+    background-color: var(--destaque);
+    color: var(--texto-inverso);
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-projeto:hover {
+    background-color: var(--destaque-inverso);
+    color: var(--destaque);
+}
 /* A animação que move o gradiente */
 @keyframes brilho-animado {
     0% {
         background-position: 0% 50%;
     }
+
     100% {
         background-position: 100% 50%;
     }
@@ -292,19 +419,24 @@ article .tipo-skill:first-of-type {
 /* Media Query para telas maiores (desktops) */
 @media (min-width: 992px) {
     main {
-        grid-template-columns: 300px 1fr; /* Duas colunas: uma fixa para a ficha, outra flexível para os detalhes */
+        grid-template-columns: 300px 1fr;
+        /* Duas colunas: uma fixa para a ficha, outra flexível para os detalhes */
     }
 
     section#detalhes {
-        grid-column: 2; /* Coloca os detalhes na segunda coluna */
+        grid-column: 2;
+        /* Coloca os detalhes na segunda coluna */
     }
 
     section#ficha {
-        grid-row: 1; /* Garante que a ficha fique na primeira linha */
-        grid-column: 1; /* Coloca a ficha na primeira coluna */
+        grid-row: 1;
+        /* Garante que a ficha fique na primeira linha */
+        grid-column: 1;
+        /* Coloca a ficha na primeira coluna */
     }
 
     .skill-container {
-        grid-template-columns: 1fr 1fr; /* Duas colunas para skills em telas maiores */
+        grid-template-columns: 1fr 1fr;
+        /* Duas colunas para skills em telas maiores */
     }
 }

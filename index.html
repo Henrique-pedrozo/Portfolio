@@ -12,11 +12,11 @@
         <header>
             <nav id="menu">
                 <ul>
-                    <li><a href=""><i class="fa-regular fa-house"></i></a></li>
-                    <li><a href=""><i class="fa-solid fa-brain"></i></a></li>
-                    <li><a href=""><i class="fa-solid fa-user-graduate"></i></a></li>
-                    <li><a href=""><i class="fa-solid fa-trowel-bricks"></i></a></li>
-                    <li><a href=""><i class="fa-solid fa-moon"></i></a></li>
+                    <li><a href="#ficha" aria-label="Início"><i class="fa-regular fa-house"></i></a></li>
+                    <li><a href="#skills" aria-label="Skills"><i class="fa-solid fa-brain"></i></a></li>
+                    <li><a href="#formacao" aria-label="Formação"><i class="fa-solid fa-user-graduate"></i></a></li>
+                    <li><a href="#projetos" aria-label="Projetos"><i class="fa-solid fa-trowel-bricks"></i></a></li>
+                    <li><a href="#" id="theme-toggle"><i class="fa-solid fa-moon"></i></a></li>
                 </ul>
             </nav>
         </header>
@@ -30,11 +30,9 @@
                     <a href="https://www.linkedin.com/in/henrique-pedrozo" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
                     <a href="https://www.instagram.com/henrique_Pedrozo120" target="_blank"><i class="fa-brands fa-instagram"></i></a>
                     <a href="https://github.com/Henrique-pedrozo"><i class="fa-brands fa-github"></i></a>
-                    <a href=""></a>
-                    <a href=""></a> 
                 </div>
             </section>
-            <secction id="detalhes">
+            <section id="detalhes">
                 <!--<article id="video"></article> Caso queria colocar um video-->
                 <article id="skills">
                     <h2><a href=""><i class="fa-solid fa-brain"></i></a> Minhas skills</h2>
@@ -44,7 +42,7 @@
                         <div class="item">
                             <div class="info">
                                 <span class="nome">
-                                    <i class="fa-brands fa-html5"></i> HTML
+                                    <i class="fa-brands fa-html5"></i>HTML
                                 </span>
                                 <span class="porcent">
                                     60%
@@ -54,7 +52,7 @@
                                 <div class="progresso" style="width: 60%;"> </div>
                             </div>
                         </div>
-                    </div> 
+                    </div>
                     <div id="skill-container">
                         <div class="item">
                             <div class="info">
@@ -120,7 +118,7 @@
                         <div class="item">
                             <div class="info">
                                 <span class="nome">
-                                    <i class="fa-solid fa-walkie-talkie"></i> Lidrança
+                                    <i class="fa-solid fa-walkie-talkie"></i> Liderança
                                 </span>
                                 <span class="porcent">
                                     90%
@@ -145,10 +143,10 @@
                                 <div class="progresso" style="width: 100%;"> </div>
                             </div>
                         </div>
-                    </div>  
+                    </div>
                 </article>
                 <article id="formacao">
-                    <h2><a href=""><i class="fa-solid fa-user-graduate"></i></a> Minha Formação</h2>
+                    <h2><a href="" aria-label="Minha Formação"><i class="fa-solid fa-user-graduate"></i></a> Minha Formação</h2>
 
                     <div class="timeline">
                         <div class="timeline-item">
@@ -157,9 +155,10 @@
                                 <h3>Análise e Desenvolvimento de Sistemas</h3>
                                 <h4>Unilavras</h4>
                                 <span class="timeline-date">2025 - Cursando</span>
-                                <p>Foco em desenvolvimento de software, banco de dados e engenharia de software para criar soluções tecnológicas completas.</p>
+                                <p>Estando agora no 2° semestre, sigo aprendendo e me desenvolvendo em Python, HTML, CSS e JavaScript. Mas é só o começo, vai ter varias outras materias a se aprender ainda.</p>
                             </div>
                         </div>
+                        
 
                         <div class="timeline-item">
                             <div class="timeline-dot"></div>
@@ -170,13 +169,45 @@
                                 <p>Curso completo cobrindo desde os fundamentos da web até técnicas avançadas de semântica e estilização com CSS3.</p>
                             </div>
                         </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>Youx Lab</h3>
+                                <h4>Instituto Youx</h4>
+                                <span class="timeline-date">2025 - Cursando</span>
+                                <p>Aprendido a conviver em um ambiente real de trabalho, com tarefas a serem compridas, trabalhos a serem feito e um curso completo e prática com <strong>Java</strong>, <strong>Sring Boot</strong> e <strong>Postgresql</strong>.</p>
+                            </div>
                         </div>
+                    </div>    
                 </article>
                 <article id="projetos">
-                    <h2><a href=""><i class="fa-solid fa-trowel-bricks"></i></a> Meus Projetos</h2>
+                    <h2><i class="fa-solid fa-trowel-bricks"></i> Meus Projetos</h2>
 
+                    <div class="projeto-card">
+                        <div class="projeto-imagem">
+                            <a href="https://conexaoliteraria.youxgroup.com.br" target="_blank">
+                                <img src="imagens/conexaoliteraria.png" alt="Tela inicial do projeto Conexão Literária">
+                            </a>
+                        </div>
+                        <div class="projeto-info">
+                            <h3>Conexão Literária</h3>
+                            <p>Meu primeiro projeto em equipe, desenvolvido na YouxLab. Atuei como desenvolvedor back-end, utilizando o padrão MVC com Java e Spring Boot para criar toda a lógica de negócio do aluno, incluindo controllers, interfaces e models.</p>
+                            <a href="https://conexaoliteraria.youxgroup.com.br" target="_blank" class="btn-projeto">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <div class="projeto-card">
+                        <div class="projeto-imagem">
+                            <a href="https://herriqueegiulia.netlify.app" target="_blank">
+                                <img src="imagens/site1ano.png" alt="Site 1 ano de namoro" style="width: 100%;">
+                            </a>
+                        </div>
+                        <div class="projeto-info">
+                            <h3>Prensente de 1 ano</h3>
+                            <p>Esse foi um projeto pessoal meu, feito para presentear minha namorada. Nele usei HTML, CSS e Javascript. Sendo o HTML semântico, o CSS adaptado para qualquer tipo de tela, e o Javacript para algumas validações. Ex: usúario e a senha estão certos.(Usuario: pao de mel; senha: 12/06/2024)</p>
+                            <a href="https://herriqueegiulia.netlify.app" target="_blank" class="btn-projeto">Ver Projeto</a>
+                        </div>
+                    </div>
                 </article>
-                <article></article>
             </section>
         </main>
 
