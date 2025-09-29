@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extra - Henrique Pedrozo</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="icon" type="image/svg" href="favicon.svg">
+    <script src="https://kit.fontawesome.com/0c2b53febd.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html" aria-label="Início"><i class="fa-regular fa-house"></i></a></li>
+            <li><a href="index.html#skills" aria-label="Skills"><i class="fa-solid fa-brain"></i></a></li>
+            <li><a href="contato.html" aria-label="Contato"><i class="fa-solid fa-address-book"></i></a></li>
+            <li><a href="extra.html" aria-label="Extra"><i class="fa-solid fa-star"></i></a></li>
+            <li><a href="#" id="theme-toggle"><i class="fa-solid fa-moon"></i></a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section id="extra-page">
+        <article>
+            <h2><i class="fa-solid fa-code"></i> Minha Jornada com Java e Spring Boot</h2>
+            <p>Uma das experiências mais enriquecedoras da minha formação tem sido o aprendizado de <strong>Java</strong> junto com o framework <strong>Spring Boot</strong>. No início, a robustez do Java parecia intimidante, mas a estrutura organizada e o poder do Spring Boot para criar aplicações web complexas de forma rápida me conquistaram.</p>
+            <p>Através de projetos como o "Conexão Literária", pude colocar em prática conceitos fundamentais do desenvolvimento back-end, como a arquitetura MVC (Model-View-Controller). Entender como separar as responsabilidades do código foi um divisor de águas.</p>
+
+            <h3>Um Exemplo de Controller Simples</h3>
+            <p>Por exemplo, criar um "Controller" no Spring para responder a uma requisição web é surpreendentemente direto. Veja um exemplo básico:</p>
+
+            <pre class="code-block"><code>@RestController
+@RequestMapping("/api/alunos")
+public class AlunoController {
+
+    @GetMapping("/{id}")
+    public ResponseEntity&lt;Aluno&gt; buscarPorId(@PathVariable Long id) {
+        // Lógica para buscar um aluno no banco de dados...
+        // ...
+        return ResponseEntity.ok(alunoEncontrado);
+    }
+}</code></pre>
+
+            <p>Essa jornada reforçou meu interesse pelo desenvolvimento back-end e me deu uma base sólida para construir aplicações escaláveis e eficientes. Continuo estudando para aprofundar meus conhecimentos em microserviços e integrações com outras tecnologias.</p>
+        </article>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 - Henrique Pedrozo | Desenvolvido para o Desafio Final de Front-end I</p>
+</footer>
+
+<script src="scripts/script.js"></script>
+</body>
+</html>

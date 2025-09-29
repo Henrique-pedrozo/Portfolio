@@ -39,7 +39,7 @@ body.dark-mode {
     --fundo-card: #1e1e1e;
 }
 
-body {  
+body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     line-height: 1.5em;
     background-color: var(--fundo-principal);
@@ -182,7 +182,7 @@ article {
     border-radius: 8px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     transition: background-color 0.3s;
-}    
+}
 
 /* Estilo para os subtítulos de skills (Técnico, Soft Skills) */
 article .tipo-skill {
@@ -237,9 +237,9 @@ article .tipo-skill:first-of-type {
     /* ESSENCIAL: para conter o brilho */
     /* Adicionamos o gradiente animado diretamente aqui */
     background: linear-gradient(90deg,
-            #ff0000, #ff7300, #fffb00, #48ff00,
-            #00ffd5, #002bff, #7a00ff, #ff00c8,
-            #ff0000);
+    #ff0000, #ff7300, #fffb00, #48ff00,
+    #00ffd5, #002bff, #7a00ff, #ff00c8,
+    #ff0000);
     background-size: 500%;
     animation: brilho-animado 4s linear infinite;
 }

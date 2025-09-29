@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Henrique Pedrozo</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="icon" type="image/svg" href="favicon.svg">
+    <script src="https://kit.fontawesome.com/0c2b53febd.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html" aria-label="Início"><i class="fa-regular fa-house"></i></a></li>
+            <li><a href="contato.html" aria-label="Contato"><i class="fa-solid fa-address-book"></i></a></li>
+            <li><a href="extra.html" aria-label="Extra"><i class="fa-solid fa-star"></i></a></li>
+            <li><a href="#" id="theme-toggle"><i class="fa-solid fa-moon"></i></a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section id="contact-page">
+        <article>
+            <h2><i class="fa-solid fa-envelope"></i> Fale Comigo</h2>
+            <p>Tem alguma pergunta, sugestão ou oportunidade? Preencha o formulário abaixo e entrarei em contato assim que possível.</p>
+
+            <form action="index.html" method="get" class="contact-form">
+                <div class="form-group">
+                    <label for="nome">Seu Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Seu E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="assunto">Assunto:</label>
+                    <input type="text" id="assunto" name="assunto" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Sua Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="btn-form">Enviar Mensagem</button>
+            </form>
+        </article>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 - Henrique Pedrozo | Desenvolvido para o Desafio Final de Front-end I</p>
+</footer>
+
+<script src="scripts/script.js"></script>
+</body>
+</html>
